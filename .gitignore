@@ -1,0 +1,36 @@
+﻿# Dependencies
+node_modules/
+
+# Build outputs
+build/
+dist/
+target/
+bin/
+obj/
+classes/
+deploy/
+.dart_tool/
+.gradle/
+.angular/
+coverage/
+
+# IDE and local machine files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.log
+
+# Secrets and local credentials
+.env
+*.env
+google-services.json
+GoogleService-Info.plist
+firebase-adminsdk.json
+serviceAccount*.json
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore

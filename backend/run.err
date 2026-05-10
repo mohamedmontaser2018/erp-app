@@ -1,0 +1,6 @@
+Firebase not initialized: Cannot find module './firebase-adminsdk.json'
+Require stack:
+- D:\Web_Development_Projects\erp_app\backend\src\config\firebase.js
+- D:\Web_Development_Projects\erp_app\backend\src\server.js
+(node:18804) [MONGOOSE] Warning: mongoose: the `new` option for `findOneAndUpdate()` and `findOneAndReplace()` is deprecated. Use `returnDocument: 'after'` instead.
+(Use `node --trace-warnings ...` to show where the warning was created)
